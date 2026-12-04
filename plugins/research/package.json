@@ -129,7 +129,7 @@
     "@zerowallscience/plugin-projects": "workspace:^",
     "@zerowallscience/plugin-base": "workspace:^",
     "@zerowallscience/research-store": "workspace:^",
-    "fast-xml-parser": "^5.11.0",
+    "fast-xml-parser": "^5.12.1",
     "lucide-react": "^0.468.0",
     "molstar": "5.11.0",
     "react": "^18.2.0",
