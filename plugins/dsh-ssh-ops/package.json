@@ -64,7 +64,7 @@
   },
   "dependencies": {
     "@xterm/addon-search": "0.15.0",
-    "mongodb": "^6.10.0",
+    "mongodb": "^7.9.0",
     "mysql2": "^3.11.0",
     "pg": "^8.13.0",
     "pg-cursor": "^2.22.0",
